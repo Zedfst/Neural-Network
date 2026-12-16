@@ -6,6 +6,6 @@ Introduction to Neural Networks
 
 [Pdf](pdfs/neural_networks.pdf)
 
-[Notebook-Tensorflow](notebooks/code_tensorflow.ipynb)
+[Notebook-Tensorflow-Les-Bases](notebooks/tensorflow_les_bases.ipynb)
 
-[Notebook-Pytorch](notebooks/code_pytorch.ipynb)
+[Notebook-Pytorch-Les-Bases](notebooks/pytorch_les_bases.ipynb)
