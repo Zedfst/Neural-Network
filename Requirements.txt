@@ -2,4 +2,5 @@ tensorflow
 torch
 pandas
 scikit-learn
+mlflow
 "dvc[gdrive]"
