@@ -2,3 +2,4 @@ tensorflow
 torch
 pandas
 scikit-learn
+dvc
